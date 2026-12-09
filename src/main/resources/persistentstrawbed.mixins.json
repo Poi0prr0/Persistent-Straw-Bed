@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.poi0prr0.persistentstrawbed.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "StrawBedMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
